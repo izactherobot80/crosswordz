@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1d3557">
+<title>Crosswords</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<section id="library">
+  <header><h1>Crosswords</h1><span id="net" hidden>Offline</span><button id="theme" aria-label="Toggle dark mode">◐</button></header>
+  <nav><button data-tab="browse" class="on">Browse all</button><button data-tab="saved">Saved offline</button></nav>
+  <div id="filters">
+    <select id="year" aria-label="Year"></select><select id="month" aria-label="Month"></select>
+    <input type="date" id="jump" aria-label="Jump to date">
+  </div>
+  <div class="bar"><button id="refresh">Refresh catalog</button><button id="bulk"></button></div>
+  <ul id="list"></ul>
+</section>
+
+<section id="game" hidden>
+  <header><button id="back" aria-label="Back to library">‹</button><h2 id="title"></h2><button id="timer" aria-label="Pause timer"></button><button id="zoom">Zoom</button><button id="tools">Tools</button></header>
+  <div id="board"><div id="grid"></div></div>
+  <div id="cluebar"><button id="prev" aria-label="Previous clue">‹</button><button id="clue"></button><button id="next" aria-label="Next clue">›</button></div>
+  <div id="keys"></div>
+</section>
+
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="./app.js"></script>
+</body>
+</html>
